@@ -14,7 +14,8 @@ compiled-library hash are recorded in [metadata.json](metadata.json).
 These are descriptor declarations, not measured results. An address match alone does not
 identify a sensor or establish that its initialization and readings work.
 
-Catalogue eligibility: Current Device Library firmware rejects profiles containing 0x36 to protect the internal fuel gauge.
+You can add this profile from the Catalogue. Connect the sensor to an external Axiom port.
+The onboard MAX17048 uses the same address on a separate mux slot (slot 7).
 
 ## Hardware and software setup
 
@@ -24,15 +25,11 @@ not been established by this migration; follow the board manufacturer's document
 Use Axiom firmware with Device Library support and a desktop browser supporting Web Serial.
 Record exact firmware, board, browser and OS versions in the test report.
 
-## Reference profile only on current firmware
+## Try the integration
 
-This profile is retained to document the existing seed library. It cannot currently be added
-under the Catalogue policy for the reason above. Do not use JSON import to bypass that restriction.
-
-To help improve support, report the exact board, firmware, desired connection and any test
-observations. A maintainer can then investigate the restriction and the required firmware or
-profile changes. [The test-report template](test-results/TEMPLATE.md) is available for those
-coordinated tests; this migration has not performed them.
+In Catalogue, choose **Add to draft** for `AdafruitSoilSensor`. In Test & tune, select the external port
+you used and check the sensor's identity and readings. Record the board, firmware version, port
+and observations in [the test-report template](test-results/TEMPLATE.md).
 
 ## Feedback and attribution
 

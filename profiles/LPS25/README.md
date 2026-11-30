@@ -37,8 +37,8 @@ Record exact firmware, board, browser and OS versions in the test report.
 8. Restore your backup if needed. Save successful, partial or failed observations using
    [the test-report template](test-results/TEMPLATE.md) and link the report from metadata.json.
 
-A built-in definition with the same name can remain a fallback. File acceptance does not
-prove the custom definition identified the device or produced correct readings.
+On current firmware a same-name custom profile replaces the built-in definition at startup.
+To restore the built-in definition, remove the custom entry, write the file and restart.
 
 ## Feedback and attribution
 

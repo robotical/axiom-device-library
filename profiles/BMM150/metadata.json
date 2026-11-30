@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "name": "BMM150",
+  "title": "BMM150 three-axis magnetometer",
+  "manufacturer": "Bosch",
+  "profile": "profile.json",
+  "documentation": "README.md",
+  "source": {
+    "repository": "https://github.com/robdobsn/RaftCore",
+    "revision": "027113836b21875c0ac7b933015e3b44bd27a0ce",
+    "path": "devtypes/records/BMM150.json"
+  },
+  "reviewStatus": "draft",
+  "testReports": [
+    "test-results/2026-11-08-raftcore-bench.md"
+  ]
+}

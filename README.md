@@ -4,32 +4,44 @@ Shared device profiles, setup guides, examples and test results for Axiom.
 
 ## Integrations
 
-These 35 profiles were copied from the existing Axiom Catalogue. Migration preserves the
-descriptors; it does not establish hardware compatibility. Integrations remain draft and
-compatibility claims apply only to the combinations in their test reports.
+The catalogue includes 35 profiles migrated from the original Axiom Catalogue and 12
+breakout profiles contributed from RaftCore. Each new guide identifies the breakout and
+firmware used in the upstream bench test. All 47 integrations are in draft review.
 
 | Integration | Purpose | Status |
 |---|---|---|
 | [AdafruitGamepad](profiles/AdafruitGamepad/README.md) | Adafruit Gamepad | Draft |
+| [AdafruitNeoKey1x4](profiles/AdafruitNeoKey1x4/README.md) | Adafruit NeoKey 1×4 key switches | Draft |
+| [AdafruitNeoSlider](profiles/AdafruitNeoSlider/README.md) | Adafruit NeoSlider slide potentiometer | Draft |
 | [AdafruitSoilSensor](profiles/AdafruitSoilSensor/README.md) | Soil Moisture Sensor | Draft |
 | [ADXL313](profiles/ADXL313/README.md) | Accelerometer | Draft |
+| [ADXL345](profiles/ADXL345/README.md) | ADXL345 three-axis accelerometer | Draft |
 | [AHT20](profiles/AHT20/README.md) | Temperature & Humidity Sensor | Draft |
 | [AMG8833](profiles/AMG8833/README.md) | Thermal Camera | Draft |
 | [AS5600](profiles/AS5600/README.md) | Magnetic Encoder | Draft |
+| [BMM150](profiles/BMM150/README.md) | BMM150 three-axis magnetometer | Draft |
 | [CAP1203](profiles/CAP1203/README.md) | Capacitive Touch | Draft |
+| [CY8CMBR3106S](profiles/CY8CMBR3106S/README.md) | CY8CMBR3106S capacitive buttons and sliders | Draft |
 | [GravityO2](profiles/GravityO2/README.md) | Oxygen Sensor | Draft |
 | [HX711](profiles/HX711/README.md) | Force Sensor | Draft |
+| [ICM20948](profiles/ICM20948/README.md) | ICM-20948 accelerometer and gyroscope | Draft |
+| [LIS2DW12](profiles/LIS2DW12/README.md) | LIS2DW12 accelerometer and temperature sensor | Draft |
 | [LPS25](profiles/LPS25/README.md) | Pressure Sensor | Draft |
 | [LSM6DS](profiles/LSM6DS/README.md) | Accelerometer & Gyroscope | Draft |
+| [LSM9DS1AG](profiles/LSM9DS1AG/README.md) | LSM9DS1 accelerometer and gyroscope | Draft |
+| [LSM9DS1M](profiles/LSM9DS1M/README.md) | LSM9DS1 three-axis magnetometer | Draft |
 | [LTR-329](profiles/LTR-329/README.md) | Light Sensor (IR and visible) | Draft |
 | [LTR-390](profiles/LTR-390/README.md) | Light Sensor (UV and visible) | Draft |
 | [M5-Weight](profiles/M5-Weight/README.md) | Weight Sensor | Draft |
 | [M5Encoder](profiles/M5Encoder/README.md) | Rotary Encoder | Draft |
 | [MAX17048](profiles/MAX17048/README.md) | Battery Fuel Gauge | Draft |
 | [MAX30101](profiles/MAX30101/README.md) | Heart Sensor | Draft |
+| [MCP960x](profiles/MCP960x/README.md) | MCP960x Type K thermocouple amplifier | Draft |
 | [MCP9808](profiles/MCP9808/README.md) | Temperature Sensor | Draft |
+| [MLX90393](profiles/MLX90393/README.md) | MLX90393 three-axis magnetometer | Draft |
 | [MMC5603](profiles/MMC5603/README.md) | Magnetometer | Draft |
 | [MPRLS](profiles/MPRLS/README.md) | Pressure Sensor | Draft |
+| [MSA301](profiles/MSA301/README.md) | MSA301 three-axis accelerometer | Draft |
 | [MXC400xXC](profiles/MXC400xXC/README.md) | Accelerometer | Draft |
 | [QwiicButton](profiles/QwiicButton/README.md) | QWIIC Button | Draft |
 | [QwiicLEDStick](profiles/QwiicLEDStick/README.md) | RGB LED Stick | Draft |
@@ -62,4 +74,7 @@ Reload an open page to load newer merged content. Profile installation is always
 user action; a repository merge never writes to connected hardware.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for feedback, contribution and review instructions.
-The repository uses the [ISC licence](LICENSE). Contributors retain their copyright.
+Contributors retain their copyright. The repository uses the [ISC licence](LICENSE).
+The imported RaftCore descriptors retain
+their [MIT notice](LICENSES/RaftCore-MIT.txt), and the BMM150 compensation formulas carry
+[Bosch’s BSD-3-Clause notice](LICENSES/Bosch-BMM150-BSD-3-Clause.txt).

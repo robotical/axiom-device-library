@@ -1,15 +1,15 @@
 # AS5600 — Magnetic Encoder
 
-Draft integration migrated from Axiom's seed catalogue. No current-stack hardware test
-is claimed here. The descriptor was copied without changes; source revision and original
-compiled-library hash are recorded in [metadata.json](metadata.json).
+This profile uses the same six register checks and six-byte polling layout as Axiom's
+built-in AS5600. The checks distinguish an external sensor from the MAX17048 on slot 7.
+The exact RaftCore source is recorded in [metadata.json](metadata.json).
 
 ## Descriptor requirements
 
 - Manufacturer recorded by the descriptor: AMS
 - Possible I²C addresses: `0x36`
 - Saved Axiom polling interval: 100 ms
-- Declared reading fields: `angle` (degrees)
+- Declared reading fields: `angle` (degrees), `magnet`, `tooWeak`, `tooStrong`, `agc`, `magnitude`
 
 These are descriptor declarations, not measured results. An address match alone does not
 identify a sensor or establish that its initialization and readings work.
@@ -34,5 +34,4 @@ and observations in [the test-report template](test-results/TEMPLATE.md).
 ## Feedback and attribution
 
 Open an issue or PR with the profile commit, exact hardware/software combination, steps and
-observations. Preserve existing reports and attribution. This profile was copied from
-Robotical's ISC-licensed axiom-web-updater; see metadata.json and the repository licence.
+observations. Preserve existing reports and attribution. The descriptor is adapted from RaftCore's AS5600 record. See metadata.json for attribution.

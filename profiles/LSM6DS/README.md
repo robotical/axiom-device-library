@@ -1,7 +1,7 @@
 # LSM6DS — Accelerometer & Gyroscope
 
 Draft integration migrated from Axiom's seed catalogue. No current-stack hardware test
-is claimed here. The descriptor was copied without changes; source revision and original
+is claimed here. Legacy polling bus-speed fields have been removed. The original source revision and
 compiled-library hash are recorded in [metadata.json](metadata.json).
 
 ## Descriptor requirements
@@ -17,6 +17,11 @@ identify a sensor or establish that its initialization and readings work.
 Catalogue eligibility: Eligible to add under the current Catalogue policy. This is not a hardware test result.
 
 ## Hardware and software setup
+
+Axiom018 configures 400 kHz on slots 1–4 and 7 for its built-in `LSM6DS3` type in
+`DevMan.typeSettings`. This shared profile retains the legacy key `LSM6DS`. Use the
+built-in type for the onboard IMU. To set a bus speed for the legacy key on a custom
+board, configure that key in the board's type settings.
 
 Before testing, identify the exact breakout board, supply voltage, logic levels and wiring.
 Confirm compatibility with Axiom's connector and document the slot used. Those details have
@@ -37,8 +42,8 @@ Record exact firmware, board, browser and OS versions in the test report.
 8. Restore your backup if needed. Save successful, partial or failed observations using
    [the test-report template](test-results/TEMPLATE.md) and link the report from metadata.json.
 
-A built-in definition with the same name can remain a fallback. File acceptance does not
-prove the custom definition identified the device or produced correct readings.
+On current firmware a same-name custom profile replaces the built-in definition at startup.
+To restore the built-in definition, remove the custom entry, write the file and restart.
 
 ## Feedback and attribution
 

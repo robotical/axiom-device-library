@@ -14,7 +14,7 @@ compiled-library hash are recorded in [metadata.json](metadata.json).
 These are descriptor declarations, not measured results. An address match alone does not
 identify a sensor or establish that its initialization and readings work.
 
-Catalogue eligibility: Protected system-profile name: MAX17048 (Axiom browser policy). Current Device Library firmware rejects profiles containing 0x36 to protect the internal fuel gauge.
+Catalogue eligibility: Protected system-profile name: MAX17048 (Axiom browser policy).
 
 ## Hardware and software setup
 
